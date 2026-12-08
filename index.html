@@ -1,27 +1,46 @@
 <!DOCTYPE html>
 <html Lang="en">
     <head>
+        <link rel="stylesheet" href="css/bookly.css">
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>BOOKLY</title>
-        <link rel="stylesheet" href="css/bookly.css">
     </head>
+
     <body>
         <header>
             <div class="container">
-                <h1>BOOKLY</h1>
-                <nav>
-                    <ul>
+                <nav class="nav_bar">
+                    <div class="profile">
+                        <img class="avatar" src="pictures/avatar-default.svg" alt="default_avatar">
+                        <span class="sign_in">Sign In</span>
+                    </div>
+                    <!-- <ul>
                         <li><a href="#">Home</a></li>
                         <li><a href="#">New Book Arrivals</a></li>
                         <li><a href="#">Most Popular</a></li>
                         <li><a href="#">More Books</a></li>
                         <li><a href="#">Reviews</a></li>
-                    </ul>
+                    </ul> -->
+                    <div class="nav-right">
+                        <div class="search-box" id="searchBox">
+                            <input type="text" class="search-input" id="searchInput" placeholder="Search books...">
+                            <button type="button" class="search-btn" id="searchBtn" aria-label="Search">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    
                 </nav>
             </div>
+        </header>
+
+        <main>
             <section class="hero">
-                <div class="container">
+                <div>
                     <h2>Discover Your Next Favorite Book</h2>
                     <p>Explore our collection of books and find your next great read.</p>
                     <a href="#" class="btn">Browse Now</a>
@@ -29,7 +48,7 @@
             </section>
 
             <section class="new_arrivals">
-                <div class="container">
+                <div>
                     <h2>New Book Arrivals</h2>
                     <div class="book-list">
                         <div class="book-item">
@@ -52,7 +71,7 @@
             </section>
 
             <section class="popular_books">
-                <div class="container">
+                <div>
                     <h2>Most Popular Books</h2>
                     <div class="book-list">
                         <div class="book-item">
@@ -74,7 +93,7 @@
                 </div>
             </section>
             <section class="more_books">
-                <div class="container">
+                <div>
                     <h2>More Books</h2>
                     <div class="book-list">
                         <div class="book-item">
@@ -97,7 +116,7 @@
             </section>
 
             <section class="reviews">
-                <div class="container">
+                <div>
                     <h2>Reviews</h2>
                     <div class="review-list">
                         <div class="review-item">
@@ -105,7 +124,7 @@
                             <span>- Reviewer 1</span>
                         </div>
                         <div class="review-item">
-                            <p>"A must-read for anyone interested in this genre."</p>
+                            <p>"This is the best website for book lovers!"</p>
                             <span>- Reviewer 2</span>
                         </div>
                         <div class="review-item">
@@ -117,10 +136,33 @@
             </section>
 
             <section class="footer">
-                <div class="container">
+                <div>
                     <p>&copy; 2026 BOOKLY. All rights reserved.</p>
                 </div>
             </section>
         </header>
+    </main>
+
+        <script>
+            const searchBox = document.getElementById('searchBox');
+            const searchBtn = document.getElementById('searchBtn');
+            const searchInput = document.getElementById('searchInput');
+
+            searchBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                searchBox.classList.toggle('active');
+                if (searchBox.classList.contains('active')) {
+                    searchInput.focus(); 
+                }
+            });
+
+            searchInput.addEventListener('click', (e) => {
+                e.stopPropagation();
+            });
+
+            document.addEventListener('click', () => {
+                searchBox.classList.remove('active');
+            });
+        </script>
     </body>
 </html>
