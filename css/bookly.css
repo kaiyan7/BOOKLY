@@ -38,6 +38,9 @@
 
 .sign_in{
     white-space: nowrap;
+    color: #F1EADA;
+    font-family: 'Tahoma', sans-serif;
+    cursor: pointer;
 }
 
 .nav-right{
@@ -90,4 +93,5 @@
 
 main{
     padding-top: 80px;
+    background-color: #F1EADA;
 }
