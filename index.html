@@ -23,93 +23,187 @@
                         <li><a href="#">Reviews</a></li>
                     </ul> -->
                     <div class="nav-right">
-                        <div class="search-box" id="searchBox">
-                            <input type="text" class="search-input" id="searchInput" placeholder="Search books...">
                             <button type="button" class="search-btn" id="searchBtn" aria-label="Search">
                                 <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <circle cx="11" cy="11" r="8"></circle>
                                     <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                                 </svg>
                             </button>
-                        </div>
                     </div>
-                    
                 </nav>
+
+                <div class="search-dropdown"id="searchBox">
+                    <input type="text" class="search-input" id="searchInput"  placeholder="Search books, authors...">
+                </div>
             </div>
         </header>
 
         <main>
-            <section class="hero">
-                <div>
-                    <h2>Discover Your Next Favorite Book</h2>
-                    <p>Explore our collection of books and find your next great read.</p>
-                    <a href="#" class="btn">Browse Now</a>
+            <section class="first_section">
+                <div class="first_section_content">
+                    <h1 class="reveal-item delay-1">Discover Your Next Favorite Book</h1>
+                    <p class="reveal-item delay-2">Explore our collection of books and find your next great read.</p>
                 </div>
             </section>
 
-            <section class="new_arrivals">
-                <div>
-                    <h2>New Book Arrivals</h2>
+            <section class="new_arrivals book-section">
+                <div class="section=inner">
+                    <h2 class="scroll-reveal">New Book Arrivals</h2>
                     <div class="book-list">
-                        <div class="book-item">
-                            <img src="images/book1.jpg" alt="Book 1">
-                            <h3>Book Title 1</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-1"
+                                data-title="The Housemaid's Secret"
+                                data-author="FREIDA McFADDEN"
+                                data-category="Fiction"
+                                data-img="pictures/new_book_1.avif"
+                                data-desc="A twisty, suspenseful thriller from a New York Times bestselling author, ideal for fans of psychological 
+                                mystery and domestic suspense.
+                                When she takes a job cleaning a wealthy couple's stunning penthouse apartment, the narrator thinks she’s found the perfect way to stay hidden and protect her own secrets. But as she settles into her new role, strange noises, unsettling discoveries, and hints of hidden pain in the home begin to draw her into something far darker than she expected. With each secret uncovered and each lie told, the danger mounts — and soon she must decide how far she’s willing to go to keep her past buried and survive what she’s become entangled in.">
+                                <div class="book-cover">
+                                    <img src="pictures/new_book_1.avif" alt="The Housemaid's Secret">
+                                </div>
+                            <h3>The Housemaid's Secret</h3>
+                            <p>FREIDA McFADDEN</p>
                         </div>
-                        <div class="book-item">
-                            <img src="images/book2.jpg" alt="Book 2">
-                            <h3>Book Title 2</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-2"
+                                data-title="She And Her Cat"
+                                data-author="Makoto Shinkai"
+                                data-category="Fiction"
+                                data-img="pictures/new_book_2.avif"
+                                data-desc="For fans of Mieko Kawakami’s Breasts and Eggs and Murata Sayaka’s Earthlings, this Japanese bestseller from renowned anime director Makoto Shinkai features four inspirational and heartwarming vignettes following women and their cats in their quests for love and connection.
+                                            Lying alone on the edge of the sidewalk in an abandoned cardboard box, a nameless narrator contemplates the indifferent world around him. With his mother long gone, his only company is the sound of the nearby train. Just as he fears that the end is near, a young woman peers down at him, this fateful encounter changing their lives forever.
+                                            So begins the first story in She and Her Cat, a collection of four interrelated, stream-of-conscious short stories in which four women and their feline companions explore the frailty of life, the pain of isolation, and the limits of communication.
+                                            With clever narration alternating between the cats and their owners, She and Her Cat offers a unique and sly commentary on human foibles and our desire for connection. A whimsical short story anthology unlike any other, it effortlessly demonstrates that even in our darkest, most lonesome moments, we are still united to this wonderous world—often in ways we could never have expected.">
+                                <div class="book-cover">
+                                    <img src="pictures/new_book_2.avif" alt="She And Her Cat">
+                                </div>
+                            <h3>She And Her Cat</h3>
+                            <p>Makoto Shinkai</p>
                         </div>
-                        <div class="book-item">
-                            <img src="images/book3.jpg" alt="Book 3">
-                            <h3>Book Title 3</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-3"
+                                data-title="One Minute Mentoring: How To Find And Work With A Mentor--And Why You'Ll Benefit From Being One"
+                                data-author="Ken Blanchard"
+                                data-category="Business & Management"
+                                data-img="pictures/new_book_3.avif"
+                                data-desc="The bestselling co-author of the legendary The One Minute Manager® and a former Twitter executive join forces to create the ultimate guide to creating powerful mentoring relationships
+                                            While most people agree that having a mentor is a good thing, they don’t know how to find one or use one for their own career development. And despite widespread approval for the idea of being a mentor, most people don’t think they have the time or skills to do so.
+                                            Positive mentoring relationships can change the way we lead and help us succeed. In One Minute Mentoring, legendary management guru Ken Blanchard and Claire Diaz-Ortiz, a former Twitter executive and early employee, combine their knowledge to provide a systematic approach to leadership development through intergenerational mentoring, giving readers great insight into the power and influence of mentoring and encouraging them to pursue their own mentoring relationships.
+                                            ">
+                                <div class="book-cover">
+                                    <img src="pictures/new_book_3.avif" alt="One Minute Mentoring: How To Find And Work With A Mentor--And Why You'Ll Benefit From Being One">
+                                </div>
+                            <h3>One Minute Mentoring: How To Find And Work With A Mentor--And Why You'Ll Benefit From Being One</h3>
+                            <p>Ken Blanchard</p>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <section class="popular_books">
-                <div>
-                    <h2>Most Popular Books</h2>
+            <section class="popular_books book-section">
+                <div class="section=inner">
+                    <h2 class="scroll-reveal">Most Popular Books</h2>
                     <div class="book-list">
-                        <div class="book-item">
-                            <img src="images/book4.jpg" alt="Book 4">
-                            <h3>Book Title 4</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-1"
+                                data-title="Atomic Habits"
+                                data-author="James Clear"
+                                data-category="Personal Development"
+                                data-img="pictures/popular_book_1.webp"
+                                data-desc="THE PHENOMENAL INTERNATIONAL BESTSELLER - 1 MILLION COPIES SOLD
+                                            Transform your life with tiny changes in behaviour - starting now.
+                                            People think that when you want to change your life, you need to think big. But world-renowned habits expert James Clear has discovered another way. He knows that real change comes from the compound effect of hundreds of small decisions - doing two push-ups a day, waking up five minutes early, or holding a single short phone call. He calls them atomic habits.
+                                            In this ground-breaking book, Clears reveals exactly how these minuscule changes can grow into such life-altering outcomes. He uncovers a handful of simple life hacks (the forgotten art of Habit Stacking, the unexpected power of the Two Minute Rule, or the trick to entering the Goldilocks Zone), and delves into cutting-edge psychology and neuroscience to explain why they matter. Along the way, he tells inspiring stories of Olympic gold medalists, leading CEOs, and distinguished scientists who have used the science of tiny habits to stay productive, motivated, and happy. These small changes will have a revolutionary effect on your career, your relationships, and your life.
+                                            ">
+                                <div class="book-cover">
+                                    <img src="pictures/popular_book_1.webp" alt="Atomic Habits">
+                                </div>
+                            <h3>Atomic Habits</h3>
+                            <p>James Clear</p>
                         </div>
-                        <div class="book-item">
-                            <img src="images/book5.jpg" alt="Book 5">
-                            <h3>Book Title 5</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-2"
+                                data-title="I Want To Die But I Still Want To Eat Tteokbokki"
+                                data-author="Baek Sehee"
+                                data-category="Personal Development"
+                                data-img="pictures/popular_book_2.avif"
+                                data-desc="Translated by International Booker shortlistee Anton Hur, the sequel to the New York Times bestselling South Korean smash hit.
+                                            Baek Sehee could never have predicted how many people I Want to Die but I Want to Eat Tteokbokki would reach across the world. A runaway international bestseller, this record of conversations with her therapist demonstrated the realities of anxiety and depression. But Baek's battle with dysthymia did not end there. In I Want to Die but I Still Want to Eat Tteokbokki, her experiences become more complex, as she vulnerably shows that striving for contentment is an ongoing journey.
+                                            ">
+                                <div class="book-cover">
+                                    <img src="pictures/popular_book_2.avif" alt="I Want To Die But I Still Want To Eat Tteokbokki">
+                                </div>
+                            <h3>I Want To Die But I Still Want To Eat Tteokbokki</h3>
+                            <p>Baek Sehee</p>
                         </div>
-                        <div class="book-item">
-                            <img src="images/book6.jpg" alt="Book 6">
-                            <h3>Book Title 6</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-3"
+                                data-title="To Paradise"
+                                data-author="Hanya Yanagihara"
+                                data-category="Fiction"
+                                data-img="pictures/popular_book_3.avif"
+                                data-desc="#1 NEW YORK TIMES BEST SELLER • From the award-winning, best-selling author of the classic A Little Life—a bold, brilliant novel spanning three centuries and three different versions of the American experiment, about lovers, family, loss and the elusive promise of utopia.
+                                            A BEST BOOK OF THE YEAR: VOGUE • ESQUIRE • NPR • GOODREADS
+                                            To Paradise is a fin de siècle novel of marvelous literary effect, but above all it is a work of emotional genius. The great power of this remarkable novel is driven by Yanagihara’s understanding of the aching desire to protect those we love—partners, lovers, children, friends, family, and even our fellow citizens—and the pain that ensues when we cannot.
+                                            ">
+                                <div class="book-cover">
+                                    <img src="pictures/popular_book_3.avif" alt="To Paradise">
+                                </div>
+                            <h3>To Paradise</h3>
+                            <p>Hanya Yanagihara</p>
                         </div>
                     </div>
                 </div>
             </section>
-            <section class="more_books">
-                <div>
-                    <h2>More Books</h2>
+            <section class="more_books book-section">
+                <div class="section=inner">
+                    <h2 class="scroll-reveal">More Books</h2>
                     <div class="book-list">
-                        <div class="book-item">
-                            <img src="images/book7.jpg" alt="Book 7">
-                            <h3>Book Title 7</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-1"
+                                data-title="The Cats We Meet Along The Way"
+                                data-author="Nadia Mikail"
+                                data-category="Children's Books"
+                                data-img="pictures/more_book_1.avif"
+                                data-desc="Seventeen-year-old Aisha hasn't seen her sister June for two years. And now that a calamity is about to end the world in nine months' time, she and her mother decide that it's time to track her down and mend the hurts of the past. Along with Aisha's boyfriend, Walter and his parents (and Fleabag the stray cat), the group take a roadtrip through Malaysia in a wildly decorated campervan - to put the past to rest, to come to terms with the present, and to hope for the future.
+                                            ">
+                                <div class="book-cover">
+                                    <img src="pictures/more_book_1.avif" alt="The Cats We Meet Along The Way">
+                                </div>
+                            <h3>The Cats We Meet Along The Way</h3>
+                            <p>Nadia Mikail</p>
                         </div>
-                        <div class="book-item">
-                            <img src="images/book8.jpg" alt="Book 8">
-                            <h3>Book Title 8</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-2"
+                                data-title="What About Me? Get Out Of Your Own Way And Discover The Power Of An Unselfish Life"
+                                data-author="Joyce Meyer"
+                                data-category="Personal Development"
+                                data-img="pictures/more_book_2.avif"
+                                data-desc="Experience the true satisfaction and power of living unselfishly with #1 New York Times bestselling author and renowned Bible teacher Joyce Meyer.
+                                            As we go about our daily lives, there is a little voice in our minds that’s always asking, “What about me?” Maybe your voice says, “When is it my turn to be noticed at work?” or “When will someone in this family do something for me?” That voice may be whispering to you about your finances, your job, or your friends, but it is always encouraging you to think about something you don’t have. And sadly, social media and our comparison culture lead us to focus on this world’s concept of happiness and success—but does it work? 
+                                            Could you be sabotaging your own joy, your purpose, your success? What could you do to get out of your own way? And most importantly, what is God’s definition of success? The Bible tells us over and over that the true source of meaning and happiness is a life focused on God and on serving others. Instead of asking when it will be our turn to get a raise, be recognized, or finally make it big, it’s time to discover the source of true and lasting of happiness and satisfaction.
+                                            By walking in this path, we will have more joy and a closer relationship with God than we could ever imagine!
+                                            ">
+                                <div class="book-cover">
+                                    <img src="pictures/more_book_2.avif" alt="What About Me? Get Out Of Your Own Way And Discover The Power Of An Unselfish Life">
+                                </div>
+                            <h3>What About Me? Get Out Of Your Own Way And Discover The Power Of An Unselfish Life</h3>
+                            <p>Joyce Meyer</p>
                         </div>
-                        <div class="book-item">
-                            <img src="images/book9.jpg" alt="Book 9">
-                            <h3>Book Title 9</h3>
-                            <p>Author Name</p>
+                        <div class="book-item scroll-reveal reveal-delay-3"
+                                data-title="How to Live Your Best Life: Live a Life You Love and Find Joy and Fulfilment Every Day"
+                                data-author="Sophie Golding"
+                                data-category="Personal Development"
+                                data-img="pictures/more_book_3.avif"
+                                data-desc="This beautiful book is filled with simple ideas, uplifting quotes and grounding affirmations to help the reader to find the things that bring them joy and live a life of fulfilment
+                                            Live your life to the fullest! Filled with thoughtful advice and inspiring quotes and affirmations, this book will show you how to envision your best, happiest life and make it reality.
+                                            Your best life is yours to define. Whether it means reaching for your dreams, finding a sense of purpose or making more time for the things you love, it’s whatever makes you feel like the very best version of yourself.
+                                            Through a collection of easy-to-follow tips and words of wisdom, this book will help you to create a life you love.
+                                            Learn how to:
+                                            ·       Visualize what your best life looks like for you
+                                            ·       Identify your core values and align your life with them
+                                            ·       Adjust your mindset with small changes and habits to stay motivated and happy
+                                            ·       Find peace within yourself and nurture self-love
+
+                                            ">
+                                <div class="book-cover">
+                                    <img src="pictures/more_book_3.avif" alt="How to Live Your Best Life: Live a Life You Love and Find Joy and Fulfilment Every Day">
+                                </div>
+                            <h3>How to Live Your Best Life: Live a Life You Love and Find Joy and Fulfilment Every Day</h3>
+                            <p>Sophie Golding</p>
                         </div>
                     </div>
                 </div>
@@ -117,17 +211,17 @@
 
             <section class="reviews">
                 <div>
-                    <h2>Reviews</h2>
+                    <h2 class="scroll-reveal">Reviews</h2>
                     <div class="review-list">
-                        <div class="review-item">
+                        <div class="review-item scroll-reveal reveal-delay-1">
                             <p>"This website was amazing!"</p>
                             <span>- Reviewer 1</span>
                         </div>
-                        <div class="review-item">
+                        <div class="review-item scroll-reveal reveal-delay-2">
                             <p>"This is the best website for book lovers!"</p>
                             <span>- Reviewer 2</span>
                         </div>
-                        <div class="review-item">
+                        <div class="review-item scroll-reveal reveal-delay-3">
                             <p>"I learned so much from this website. Highly recommend!"</p>
                             <span>- Reviewer 3</span>
                         </div>
@@ -143,6 +237,21 @@
         </header>
     </main>
 
+        <div class="book-modal" id="bookModal">
+            <div class="modal-content">
+                <button type="button" class="close-modal" id="closeModal" aria-label="Close">&times;</button>
+                <div class="modal-body">
+                    <img id="modalImg" src="" alt="Book Cover">
+                    <div class="modal-info">
+                        <span class="modal-category" id="modalCategory"></span>
+                        <h2 id="modalTitle"></h2>
+                        <p class="modal-author" id="modalAuthor"></p>
+                        <p class="modal-desc" id="modalDesc"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <script>
             const searchBox = document.getElementById('searchBox');
             const searchBtn = document.getElementById('searchBtn');
@@ -156,12 +265,54 @@
                 }
             });
 
-            searchInput.addEventListener('click', (e) => {
+            searchBox.addEventListener('click', (e) => {
                 e.stopPropagation();
             });
 
             document.addEventListener('click', () => {
                 searchBox.classList.remove('active');
+            });
+
+
+            const revealElements = document.querySelectorAll('.scroll-reveal');
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15
+            });
+
+            revealElements.forEach(el => observer.observe(el));
+
+            // book description
+            const bookItems = document.querySelectorAll('.book-item');
+            const bookModal = document.getElementById('bookModal');
+            const closeModal = document.getElementById('closeModal');
+
+            bookItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    document.getElementById('modalTitle').textContent = item.dataset.title;
+                    document.getElementById('modalAuthor').textContent = 'By ' + item.dataset.author;
+                    document.getElementById('modalCategory').textContent = item.dataset.category;
+                    document.getElementById('modalImg').src = item.dataset.img;
+                    document.getElementById('modalDesc').textContent = item.dataset.desc;
+                    bookModal.classList.add('open');
+                });
+            });
+
+            // close book description
+            closeModal.addEventListener('click', () => {
+                bookModal.classList.remove('open');
+            });
+            bookModal.addEventListener('click', (e) => {
+                if (e.target === bookModal) {
+                    bookModal.classList.remove('open');
+                }
             });
         </script>
     </body>
