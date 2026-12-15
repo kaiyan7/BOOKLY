@@ -51,7 +51,7 @@ body {
 
 .sign_in{
     white-space: nowrap;
-    color: #faf6ee;
+    color: white;
     font-family: 'Tahoma', sans-serif;
     cursor: pointer;
     transition: transform 0.3s ease;
@@ -65,6 +65,15 @@ body {
     display:flex;
     align-items: center;
     gap: 12px
+}
+
+/* bookly */
+.bookly{
+    color: white;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
 }
 
 /* Search Box */
