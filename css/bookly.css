@@ -1,3 +1,5 @@
+@import url('https://googleapis.com');
+
 * {
     margin: 0;
     padding: 0;
@@ -8,6 +10,7 @@ body {
     margin: 0;
     padding: 0;
     background-color: #F1EADA;
+    font-family: 'Inter', sans-serif;
 }
 
 /* Navigation bar */
@@ -52,7 +55,7 @@ body {
 .sign_in{
     white-space: nowrap;
     color: white;
-    font-family: 'Tahoma', sans-serif;
+    /* font-family: 'Tahoma', sans-serif; */
     cursor: pointer;
     transition: transform 0.3s ease;
 }
@@ -70,7 +73,8 @@ body {
 /* bookly */
 .bookly{
     color: white;
-    font-family: 'Fredoka', sans-serif;
+    /* font-family: 'Fredoka', sans-serif; */
+    font-family: 'Crimson Text', BlinkMacSystemFont, Georgia, serif;
     font-size: 1.8rem;
     font-weight: 600;
     letter-spacing: 2px;
@@ -188,7 +192,7 @@ main{
     justify-content: center;
     height: 90vh;
     background-color: #F1EADA;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../pictures/book_background.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("../pictures/book_background3.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -207,7 +211,7 @@ main{
     content: "";
     position: absolute;
     inset: 0;                 
-    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../pictures/book_background.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("../pictures/book_background3.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
