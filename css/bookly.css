@@ -10,7 +10,8 @@ body {
     margin: 0;
     padding: 0;
     background-color: #F1EADA;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Inter', -apple-system, 
+    BlinkMacSystemFont,  sans-serif;
 }
 
 /* Navigation bar */
@@ -38,29 +39,35 @@ body {
     padding: 0;
     width: 100%;
 }
+
 .profile{
     display:flex;
     align-items: center;
-    gap: 8px;
-}
-.avatar{
-    width: 30px;
-    height: 30px;
-    border-radius: 50%;
-    object-fit: cover;
-    background-color:aliceblue;
-    margin: 0;
+    padding-left:43px;
+    font-size: 18px;
+    font-weight:300px;
 }
 
-.sign_in{
+.profile i{
+    position:fixed;
+    left:25px;
+    font-size:23px;
+    color:white;
+    border: solid 2px white;
+    border-radius:50%;
+}
+
+.login{
     white-space: nowrap;
     color: white;
-    /* font-family: 'Tahoma', sans-serif; */
+    font-weight:500px;
+    text-decoration: none;
     cursor: pointer;
     transition: transform 0.3s ease;
 }
 
-.sign_in:hover{
+.login:hover{
+    color:blue;
     transform: scale(1.05);
 }
 
@@ -71,9 +78,8 @@ body {
 }
 
 /* bookly */
-.bookly{
+.bookly h1{
     color: white;
-    /* font-family: 'Fredoka', sans-serif; */
     font-family: 'Crimson Text', BlinkMacSystemFont, Georgia, serif;
     font-size: 1.8rem;
     font-weight: 600;
