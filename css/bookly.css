@@ -9,9 +9,8 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #F1EADA;
-    font-family: 'Inter', -apple-system, 
-    BlinkMacSystemFont,  sans-serif;
+    background-color: #F5EBDD;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 /* Navigation bar */
@@ -23,7 +22,7 @@ body {
     gap: 30px;
     width: 100%;
     height:auto;
-    background-color:#584738;
+    background-color:#493326;
     padding: 18px 20px;
     box-sizing: border-box;
     justify-content: space-between;
@@ -38,6 +37,8 @@ body {
     justify-content: space-between;
     padding: 0;
     width: 100%;
+    position: relative;
+    /* text-align: center; */
 }
 
 .profile{
@@ -52,7 +53,7 @@ body {
     position:fixed;
     left:25px;
     font-size:23px;
-    color:white;
+    color:#FFF4DF;
     border: solid 2px white;
     border-radius:50%;
 }
@@ -78,11 +79,30 @@ body {
 }
 
 /* bookly */
-.bookly h1{
-    color: white;
+
+/* !!! */
+.bookly {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    padding: 10px 20px 18px;
+}
+
+.bookly h1 {
+    color: #FFF4DF;
     font-family: 'Crimson Text', BlinkMacSystemFont, Georgia, serif;
+    padding-top:10px;
     font-size: 1.8rem;
     font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.bookly p {
+    color: #FFF4DF;
+    padding-top: 5px;
+    text-align: center;
+    font-size: 13px;
     letter-spacing: 2px;
 }
 
@@ -119,7 +139,7 @@ body {
     top: 100%;
     left: 50%;
     transform: translateX(-50%);
-    width: 80%;
+    width: 50%; /*shorten by ce*/
     background-color: #F1EADA;
     padding: 0 20px;
     box-sizing: border-box;
@@ -143,7 +163,7 @@ body {
     width: 100%;
     max-width: 500px;
     padding: 8px 16px;
-    border: 1px solid #d6cbbd;
+    border: 3px solid #d6cbbd;
     border-radius: 20px;
     outline: none;
     background-color: #F1EADA; 

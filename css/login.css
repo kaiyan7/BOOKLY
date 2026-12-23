@@ -12,8 +12,7 @@ body{
     align-items:center;
     min-height:100vh;
     background:#F1EADA;
-    font-family: 'Inter', -apple-system, 
-    BlinkMacSystemFont,  sans-serif;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .container{
